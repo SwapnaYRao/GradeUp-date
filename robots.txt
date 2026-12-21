@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gradeup-0jmn.netlify.app/sitemap.xml
